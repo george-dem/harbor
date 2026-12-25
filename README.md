@@ -132,7 +132,7 @@ The settings list all of them, with a switch for each.
 - 🛟 **If Harbor crashes**, a small helper puts your programs back on the desktop.
 - 🌙 The secret space hides apps from the rest of Harbor, not from Windows: Task Manager still shows them.
 - 🛡️ Programs that run as administrator can only come in if Harbor does too.
-- ⬆️ **To update**, close Harbor and replace `harbor.exe`. Everything you set up stays.
+- ⬆️ **To update** through harbor, there's a button at the bottom of the ribbon & also in Settings>Harbor. Everything you set up stays.
 
 ## 🎁 Comes with
 
