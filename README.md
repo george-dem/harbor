@@ -35,7 +35,9 @@ Your programs really live in here. Chrome, your code editor, a website you turne
 
 **Too loud.** Turn the music down without touching the call, and send the call to your headset. Both in the same small panel.
 
-**Afternoon, other project.** Switch the profile. Other apps, other look, other notes. What you left can keep running, or go to sleep and give its memory back.
+**A break.** Open the player and lean back. The room takes the colors of the cover, the words light up as they are sung, and a record turns behind the sleeve.
+
+**Afternoon, other project.** Switch the profile. Other apps, other look, other notes, and every window back on the monitor where you left it. What you left can keep running, or go to sleep and give its memory back.
 
 **Evening.** Hold to close. Your programs go back to the desktop, still running, or everything ends at once. You choose.
 
@@ -50,14 +52,33 @@ Installed programs open *inside* Harbor, next to your web apps. Something is alr
 - 🔴 **See what is new**: unread counts and dots right on the icons
 - 👥 **Profiles**: work, home, a project, each with its own apps, look and notes
 - 🪟 **Several windows**: up to four of the same profile, for more than one screen
+- 📐 **Saved layouts**: a profile remembers its windows, their monitors and sizes, and can open again what was running
 - 😴 **Sleeping apps**: what you don't look at gives its memory back
 - 🗂️ **Tabs and sign-ins**: web apps have tabs of their own and stay signed in
 - 🔁 **Restart without losing your place**: programs step out to the desktop and come back in, web apps with their tabs
 - 🌙 **A secret space**: hold the moon for three seconds
 
+### 🎵 A player worth leaving open
+
+Spotify, YouTube Music, a video in the browser: whatever plays on your PC, **Harbor Player** shows it and controls it.
+
+![Harbor Player: the cover with a turning record, the analyzer, and the line being sung lit up at the bottom](images/player.webp)
+
+- 🎤 **Lyrics in time with the song**: the line being sung lights up, or open the whole song beside the player
+- 🌌 **Six living backgrounds** in the colors of the cover, a palette of your choice, or your own picture or video
+- 📈 **A real analyzer**: spectrum, spectrogram, loudness, tempo, stereo, for any speaker you choose
+- 🖼️ **Sharp covers and track info**: release date, genre, label
+- 🔓 **Yours to arrange**: unlock the player, lyrics, clock or analyzer, drag it, scroll to resize it
+
+![Four of the six backgrounds: Aurora, Bloom, Waves and Nebula](images/player-backgrounds.webp)
+
+### ⌨️ Alt+Tab that knows both worlds
+
+<kbd>Alt</kbd> <kbd>Tab</kbd> goes through everything you have open, inside Harbor and outside, last used first. <kbd>Win</kbd> <kbd>Tab</kbd> shows it large. A tap on the <kbd>Win</kbd> key hides the ribbon, and holding it brings up the Windows taskbar. In a full-screen game Harbor keeps its hands off, and each of these has its own switch.
+
 ### 🎨 A main menu you want to look at
 
-Nine styles over living skies, your own pictures or videos. Unlock any part, drag it, scroll to resize it, or hide the search bar and just start typing. Every profile remembers its own, and an open app can have a different background behind it than the main menu.
+Nine styles over living skies, your own pictures or videos, or the wallpaper you already have, straight from Windows or Wallpaper Engine. Unlock any part, drag it, scroll to resize it, or hide the search bar and just start typing. Every profile remembers its own, and an open app can have a different background behind it than the main menu.
 
 ![Four of the nine main menu styles](images/menus.webp)
 
@@ -70,10 +91,10 @@ Nine styles over living skies, your own pictures or videos. Unlock any part, dra
 | 📸 **Screenshots** | Harbor, the open app, or any part of the screen, straight to the clipboard. |
 | 📋 **Shelf** | What you copied lately: text, pictures, files. Stays on your PC. |
 | 📥 **Drop shelf** | Drag files in from one app and out into another. |
-| 🎚️ **Mixer** | Volume and speaker for each app, with an equalizer. |
+| 🎚️ **Mixer** | Volume and speaker for each app, with an equalizer and presets you can preview. |
 | 📊 **Meters** | Processor, memory, graphics card, drive and network, in your colors and order. |
-| 🩺 **Running apps** | What each app uses, with a button to restart or end it. |
-| 🎵 **Player** | See and control what is playing, wherever it plays. |
+| 🩺 **Running apps** | What each app uses, with a button to restart or end it, and everything else on the PC too, like Task Manager. |
+| 📁 **Files** | A button for Glint, a file explorer that opens right inside Harbor. |
 
 ![A board in Harbor's Paint with three steps, a star, a heart and a speech bubble](images/paint.webp)
 
@@ -85,7 +106,7 @@ Big words, few of them. Or just start typing: every setting that matches shows u
 
 ### 🔄 Always current, never pushy
 
-The button at the bottom of the ribbon lights up when there is a new version. You choose how often it looks, from every 30 minutes to once a day. Nothing is installed by itself.
+The button at the bottom of the ribbon lights up when there is a new version. Press **Download**, then **Install**: Harbor restarts as the new version, your programs come back, and everything you set up stays. You choose how often it looks, from every 30 minutes to once a day. Nothing is downloaded or installed by itself.
 
 <p align="center"><img src="images/update.webp" alt="The update panel with the current version and how often Harbor looks" width="620"></p>
 
@@ -117,25 +138,30 @@ You need Windows 11, or Windows 10 with the [WebView2 Runtime](https://developer
 | | |
 |---|---|
 | <kbd>Ctrl</kbd> <kbd>Alt</kbd> <kbd>H</kbd> | Bring Harbor up from anywhere, ready to type |
+| <kbd>Alt</kbd> <kbd>Tab</kbd> | Switch between all apps, inside and outside Harbor |
+| <kbd>Win</kbd> <kbd>Tab</kbd> | The same with large previews |
+| <kbd>Win</kbd> | Tap: show or hide the ribbon. Hold: the Windows taskbar |
 | <kbd>Ctrl</kbd> <kbd>K</kbd> | Main menu and search |
 | <kbd>Ctrl</kbd> <kbd>1</kbd> to <kbd>9</kbd> | Jump to an app |
 | <kbd>Ctrl</kbd> <kbd>T</kbd> · <kbd>W</kbd> · <kbd>Tab</kbd> | Tabs in web apps |
 | <kbd>Ctrl</kbd> <kbd>Z</kbd> | Undo a change on the main menu |
 
-The settings list all of them, with a switch for each.
+The settings list all of them, with a switch for each. Prefer Windows' own <kbd>Alt</kbd> <kbd>Tab</kbd>? One click.
 
 ## 💡 Good to know
 
-- 🪶 **Small**: one program of about 3 MB, written in Rust. It uses the WebView2 that Windows already has.
+- 🪶 **Small**: one program of about 5 MB, written in Rust. It uses the WebView2 that Windows already has.
 - 🔒 **Yours**: no account. Your settings, notes and boards stay on your PC, in `%LOCALAPPDATA%\Harbor`.
+- 🎤 **What goes online for the player**: title and artist, to find lyrics (lrclib.net, lrc.red), covers and track info (iTunes, Deezer). Each can be switched off. The sound itself is never recorded or sent.
 - 💾 **Backed up**: one backup a day by itself, or everything in one file to take to another PC.
 - 🛟 **If Harbor crashes**, a small helper puts your programs back on the desktop.
 - 🌙 The secret space hides apps from the rest of Harbor, not from Windows: Task Manager still shows them.
 - 🛡️ Programs that run as administrator can only come in if Harbor does too.
-- ⬆️ **To update** through harbor, there's a button at the bottom of the ribbon & also in Settings>Harbor. Everything you set up stays.
+- ⬆️ **To update**, use the button at the bottom of the ribbon or Settings > Harbor. By hand: close Harbor and replace `harbor.exe`. Everything you set up stays either way.
 
 ## 🎁 Comes with
 
-**CosmoPlayer** <sub>(Windowed)</sub> from [cosmolabs-kr/Wallpaper](https://github.com/cosmolabs-kr/Wallpaper), and a button for **Glint**, a file explorer from [shadijhade/glint](https://github.com/shadijhade/glint) that you get from the Microsoft Store.
+- **Harbor Player**, part of Harbor. <sub>The optional character in it is unofficial fan art of Mori Calliope (hololive, COVER Corp.), based on an AI-generated picture by FireDextro on Civitai. Not for commercial use.</sub>
+- A button for **Glint**, a file explorer from [shadijhade/glint](https://github.com/shadijhade/glint) that you get from the Microsoft Store.
 
 <p align="center"><br><img src="images/icon.png" alt="" width="72"><br><sub>The apps, the song and the notes in the pictures are made up.</sub></p>
